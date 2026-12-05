@@ -94,7 +94,7 @@ This step removes duplicated haplotigs (contigs that represent the same genomic 
 **Command**
 
 ```bash
-bash run_purge_dups_telo.sh \
+bash run_purge_dups.sh \
     3.hifiasm_q20l10000_telo/Cbr-08-07-2026_q20l10000_l3_telo.hic.hap1.p_ctg.fa \
     2.Filtragem-dadosbrutos/Cbr-08-07-2026_q20_l10000.fastq.gz
 ```
@@ -113,7 +113,6 @@ Contaminant removal is done in three sub-steps: generating BlobTools files, plot
 This step aligns the reads back to the purged assembly and runs the BLAST/coverage analysis needed by BlobTools.
 
 ```bash
-# Haplotype 1
 bash run_blob.sh \
     3.hifiasm_q20l10000_telo/5.Purge_Cbr-08-07-2026_q20l10000_l3_telo.hic.hap1.p_ctg/Cbr-08-07-2026_q20l10000_l3_telo.hic.hap1.p_ctg.purged.fa \
     2.Filtragem-dadosbrutos/Cbr-08-07-2026_q20_l10000.fastq.gz \
