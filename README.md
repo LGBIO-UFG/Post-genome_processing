@@ -238,7 +238,7 @@ bash remove_organelle_contigs.sh \
 **Before running:** create the meryl k-mer database and download the BUSCO lineage dataset.
 
 ```bash
-bash Genome_QC.sh \
+bash Genome_single_QC.sh \
     organelle_removal_telo_hap1/genome_without_organelles.fasta \
     Genome_QC
 ```
